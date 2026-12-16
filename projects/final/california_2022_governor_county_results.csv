@@ -1,0 +1,117 @@
+State,County,County_Seat_City,Candidate,Party,Votes,Two_Candidate_Vote_Percentage,County_Seat_Latitude,County_Seat_Longitude,Election,Office,Coordinate_Note
+California,Alameda,Oakland,Gavin Newsom,Democratic,387046,79.32,37.7652,-122.2416,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Alameda,Oakland,Brian Dahle,Republican,100923,20.68,37.7652,-122.2416,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Alpine,Markleeville,Gavin Newsom,Democratic,363,58.64,38.6946,-120.0427,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Alpine,Markleeville,Brian Dahle,Republican,256,41.36,38.6946,-120.0427,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Amador,Jackson,Gavin Newsom,Democratic,6027,32.31,38.3488,-120.7741,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Amador,Jackson,Brian Dahle,Republican,12628,67.69,38.3488,-120.7741,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Butte,Oroville,Gavin Newsom,Democratic,31502,43.49,39.7285,-121.8375,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Butte,Oroville,Brian Dahle,Republican,40939,56.51,39.7285,-121.8375,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Calaveras,San Andreas,Gavin Newsom,Democratic,7103,33.44,38.196,-120.6805,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Calaveras,San Andreas,Brian Dahle,Republican,14137,66.56,38.196,-120.6805,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Colusa,Colusa,Gavin Newsom,Democratic,1553,27.92,39.2143,-122.0094,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Colusa,Colusa,Brian Dahle,Republican,4009,72.08,39.2143,-122.0094,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Contra Costa,Martinez,Gavin Newsom,Democratic,265371,68.31,37.9769,-122.0336,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Contra Costa,Martinez,Brian Dahle,Republican,123132,31.69,37.9769,-122.0336,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Del Norte,Crescent City,Gavin Newsom,Democratic,3264,38.97,41.7354,-124.2005,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Del Norte,Crescent City,Brian Dahle,Republican,5111,61.03,41.7354,-124.2005,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,El Dorado,Placerville,Gavin Newsom,Democratic,34534,38.95,38.7296,-120.7985,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,El Dorado,Placerville,Brian Dahle,Republican,54137,61.05,38.7296,-120.7985,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Fresno,Fresno,Gavin Newsom,Democratic,98417,44.92,36.7378,-119.7871,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Fresno,Fresno,Brian Dahle,Republican,120668,55.08,36.7378,-119.7871,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Glenn,Willows,Gavin Newsom,Democratic,1930,24.34,39.5243,-122.1936,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Glenn,Willows,Brian Dahle,Republican,6000,75.66,39.5243,-122.1936,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Humboldt,Eureka,Gavin Newsom,Democratic,29541,61.8,40.8021,-124.1637,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Humboldt,Eureka,Brian Dahle,Republican,18257,38.2,40.8021,-124.1637,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Imperial,El Centro,Gavin Newsom,Democratic,16711,55.95,32.792,-115.5631,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Imperial,El Centro,Brian Dahle,Republican,13158,44.05,32.792,-115.5631,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Inyo,Independence,Gavin Newsom,Democratic,3382,45.23,36.6077,-117.8039,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Inyo,Independence,Brian Dahle,Republican,4095,54.77,36.6077,-117.8039,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Kern,Bakersfield,Gavin Newsom,Democratic,69706,36.94,35.3733,-119.0187,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Kern,Bakersfield,Brian Dahle,Republican,119006,63.06,35.3733,-119.0187,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Kings,Hanford,Gavin Newsom,Democratic,9389,34.89,36.3275,-119.6457,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Kings,Hanford,Brian Dahle,Republican,17523,65.11,36.3275,-119.6457,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Lake,Lakeport,Gavin Newsom,Democratic,9771,48.54,39.0429,-122.9158,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Lake,Lakeport,Brian Dahle,Republican,10360,51.46,39.0429,-122.9158,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Lassen,Susanville,Gavin Newsom,Democratic,1444,15.75,40.4163,-120.653,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Lassen,Susanville,Brian Dahle,Republican,7726,84.25,40.4163,-120.653,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Los Angeles,Los Angeles,Gavin Newsom,Democratic,1620053,67.81,34.056,-118.2468,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Los Angeles,Los Angeles,Brian Dahle,Republican,769174,32.19,34.056,-118.2468,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Madera,Madera,Gavin Newsom,Democratic,13283,35.94,36.9613,-120.0607,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Madera,Madera,Brian Dahle,Republican,23678,64.06,36.9613,-120.0607,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Marin,San Rafael,Gavin Newsom,Democratic,95289,80.03,38.0025,-122.2654,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Marin,San Rafael,Brian Dahle,Republican,23775,19.97,38.0025,-122.2654,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Mariposa,Mariposa,Gavin Newsom,Democratic,2944,37.55,37.4849,-119.9663,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Mariposa,Mariposa,Brian Dahle,Republican,4896,62.45,37.4849,-119.9663,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Mendocino,Ukiah,Gavin Newsom,Democratic,19031,62.61,39.3077,-123.7995,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Mendocino,Ukiah,Brian Dahle,Republican,11363,37.39,39.3077,-123.7995,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Merced,Merced,Gavin Newsom,Democratic,25200,45.59,37.3022,-120.4829,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Merced,Merced,Brian Dahle,Republican,30073,54.41,37.3022,-120.4829,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Modoc,Alturas,Gavin Newsom,Democratic,687,20.13,41.476,-120.5425,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Modoc,Alturas,Brian Dahle,Republican,2725,79.87,41.476,-120.5425,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Mono,Bridgeport,Gavin Newsom,Democratic,2493,54.56,37.3635,-118.3951,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Mono,Bridgeport,Brian Dahle,Republican,2076,45.44,37.3635,-118.3951,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Monterey,Salinas,Gavin Newsom,Democratic,65262,63.9,36.6002,-121.8947,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Monterey,Salinas,Brian Dahle,Republican,36867,36.1,36.6002,-121.8947,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Napa,Napa,Gavin Newsom,Democratic,32437,64.73,38.2975,-122.2869,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Napa,Napa,Brian Dahle,Republican,17671,35.27,38.2975,-122.2869,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Nevada,Nevada City,Gavin Newsom,Democratic,26655,52.54,39.2616,-121.0161,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Nevada,Nevada City,Brian Dahle,Republican,24082,47.46,39.2616,-121.0161,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Orange,Santa Ana,Gavin Newsom,Democratic,464206,48.51,33.7175,-117.8311,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Orange,Santa Ana,Brian Dahle,Republican,492734,51.49,33.7175,-117.8311,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Placer,Auburn,Gavin Newsom,Democratic,73619,40.43,38.7907,-121.2358,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Placer,Auburn,Brian Dahle,Republican,108450,59.57,38.7907,-121.2358,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Plumas,Quincy,Gavin Newsom,Democratic,3083,35.71,40.0046,-120.8385,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Plumas,Quincy,Brian Dahle,Republican,5550,64.29,40.0046,-120.8385,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Riverside,Riverside,Gavin Newsom,Democratic,285000,47.83,33.9533,-117.3962,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Riverside,Riverside,Brian Dahle,Republican,310901,52.17,33.9533,-117.3962,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Sacramento,Sacramento,Gavin Newsom,Democratic,274680,57.51,38.5816,-121.4944,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Sacramento,Sacramento,Brian Dahle,Republican,202933,42.49,38.5816,-121.4944,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,San Benito,Hollister,Gavin Newsom,Democratic,10428,53.26,36.8525,-121.4016,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,San Benito,Hollister,Brian Dahle,Republican,9150,46.74,36.8525,-121.4016,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,San Bernardino,San Bernardino,Gavin Newsom,Democratic,215391,47.39,34.1083,-117.2898,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,San Bernardino,San Bernardino,Brian Dahle,Republican,239109,52.61,34.1083,-117.2898,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,San Diego,San Diego,Gavin Newsom,Democratic,574121,55.78,32.7157,-117.1611,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,San Diego,San Diego,Brian Dahle,Republican,455107,44.22,32.7157,-117.1611,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,San Francisco,San Francisco,Gavin Newsom,Democratic,257402,85.38,37.7749,-122.4194,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,San Francisco,San Francisco,Brian Dahle,Republican,44064,14.62,37.7749,-122.4194,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,San Joaquin,Stockton,Gavin Newsom,Democratic,85498,48.22,37.9577,-121.2908,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,San Joaquin,Stockton,Brian Dahle,Republican,91827,51.78,37.9577,-121.2908,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,San Luis Obispo,San Luis Obispo,Gavin Newsom,Democratic,61166,51.13,35.2828,-120.6596,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,San Luis Obispo,San Luis Obispo,Brian Dahle,Republican,58464,48.87,35.2828,-120.6596,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,San Mateo,Redwood City,Gavin Newsom,Democratic,185599,74.98,37.563,-122.3255,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,San Mateo,Redwood City,Brian Dahle,Republican,61918,25.02,37.563,-122.3255,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Santa Barbara,Santa Barbara,Gavin Newsom,Democratic,80648,59.57,34.4208,-119.6982,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Santa Barbara,Santa Barbara,Brian Dahle,Republican,54726,40.43,34.4208,-119.6982,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Santa Clara,San Jose,Gavin Newsom,Democratic,379377,70.01,37.3382,-121.8863,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Santa Clara,San Jose,Brian Dahle,Republican,162518,29.99,37.3382,-121.8863,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Santa Cruz,Santa Cruz,Gavin Newsom,Democratic,79117,75.95,36.9741,-122.0308,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Santa Cruz,Santa Cruz,Brian Dahle,Republican,25052,24.05,36.9741,-122.0308,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Shasta,Redding,Gavin Newsom,Democratic,18607,27.16,40.5865,-122.3917,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Shasta,Redding,Brian Dahle,Republican,49913,72.84,40.5865,-122.3917,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Sierra,Downieville,Gavin Newsom,Democratic,529,34.28,39.5768,-120.2433,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Sierra,Downieville,Brian Dahle,Republican,1014,65.72,39.5768,-120.2433,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Siskiyou,Yreka,Gavin Newsom,Democratic,6326,35.69,41.4226,-122.3861,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Siskiyou,Yreka,Brian Dahle,Republican,11397,64.31,41.4226,-122.3861,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Solano,Fairfield,Gavin Newsom,Democratic,77769,59.54,38.2494,-122.04,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Solano,Fairfield,Brian Dahle,Republican,52850,40.46,38.2494,-122.04,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Sonoma,Santa Rosa,Gavin Newsom,Democratic,140041,70.92,38.4404,-122.7141,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Sonoma,Santa Rosa,Brian Dahle,Republican,57413,29.08,38.4404,-122.7141,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Stanislaus,Modesto,Gavin Newsom,Democratic,55311,42.23,37.6391,-120.9969,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Stanislaus,Modesto,Brian Dahle,Republican,75656,57.77,37.6391,-120.9969,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Sutter,Yuba City,Gavin Newsom,Democratic,9082,32.31,39.1404,-121.6169,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Sutter,Yuba City,Brian Dahle,Republican,19024,67.69,39.1404,-121.6169,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Tehama,Red Bluff,Gavin Newsom,Democratic,5024,24.35,40.1785,-122.2358,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Tehama,Red Bluff,Brian Dahle,Republican,15607,75.65,40.1785,-122.2358,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Trinity,Weaverville,Gavin Newsom,Democratic,1860,41.09,40.735,-123.1522,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Trinity,Weaverville,Brian Dahle,Republican,2667,58.91,40.735,-123.1522,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Tulare,Visalia,Gavin Newsom,Democratic,33273,36.43,36.2077,-119.3473,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Tulare,Visalia,Brian Dahle,Republican,58053,63.57,36.2077,-119.3473,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Tuolumne,Sonora,Gavin Newsom,Democratic,8471,36.47,37.9829,-120.3822,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Tuolumne,Sonora,Brian Dahle,Republican,14759,63.53,37.9829,-120.3822,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Ventura,Ventura,Gavin Newsom,Democratic,153226,54.54,34.2805,-119.2945,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Ventura,Ventura,Brian Dahle,Republican,127709,45.46,34.2805,-119.2945,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Yolo,Woodland,Gavin Newsom,Democratic,44328,66.03,38.6785,-121.7733,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Yolo,Woodland,Brian Dahle,Republican,22807,33.97,38.6785,-121.7733,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Yuba,Marysville,Gavin Newsom,Democratic,6534,33.28,39.1404,-121.6169,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
+California,Yuba,Marysville,Brian Dahle,Republican,13097,66.72,39.1404,-121.6169,2022 General Election,Governor,Approximate county-seat coordinates; not county polygon centroids
